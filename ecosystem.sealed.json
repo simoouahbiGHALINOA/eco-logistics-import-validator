@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-logistics-import-validator",
+  "iv": "bSwTRDyIIpkFZRkQ",
+  "authTag": "lIfIWpQwa4B6alKgeDO0dQ",
+  "ciphertext": "ahOcSGnEEGg--QOSua3Z0dU7ruak2zs0zj8n45tHY8cHd11Mxw8d4WKjb7aV4fKqGzH8VpOnZ9CEziXp_s7DWEbNkUy-_sa-UrmGnoDcXHUAg3qox7dTVGHYs3Zl2pykuBLPgJEolwNueSDoA92WKD8j1ljmBLQa42WFq8BqVb-0_i36kFyjc3y_1ZSyicqxLUfepgP7MxZT5fwgvtomkUUylp8r45ZQ3pdny7Yy0TI5LW6D_EIFnuDzPmQcvY3kiwHvOhm6bpUn_BOMUavKejJhUJS7EyAB7WJlN49sL5fwMf7rqKVgTws3InZhmIRMqc9fe0xf0byxoD1OpL_KmNGIPRN6Alp8SLi9lP75R6PajiPT3sPC3hUluRF9XvMglmDx4zSMjaNEiPRCNcL8mIw5rAiJ0Aesugy050u7-dw4_5XC-px2EqKvsFF5QVnSfvPaMIQdcNrg6nQyfa5RVs3q-ppe28P8VoaWQkSEoamOCAdJ367nyfiL2zuAOuzHSnAEBCoer9SnVvqrDvay4ozYgkcrBz-aDU5HHD38vKSReWpMA0iAj896p9Mp9HVQXLAspCnez9oiRM44GvonjS2sR_yVx11KfMObAAaJCausCFzXHvYOUdBOuS4Rip1XI5hTlZTN6QI-17qRckkS-UCb7MF1ZzliG--3_zVG3-y9AtdXbNS_AoudMwXEGIVI3T9NU3ybIXdq5sTTbFcYUfyVljz-CPe70Bgm-H6-MG1tVrhJ0Lu2XILKtA6ZZl-O2Qu2QPHl9RWkZlHqKhZGHw",
+  "encryptedAt": "2026-12-11T09:08:20.284Z"
+}
